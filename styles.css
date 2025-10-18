@@ -1,0 +1,128 @@
+body {
+    color: white;
+    font-family: Roboto;
+    text-align: center;
+    margin: 0;
+}
+#hero {
+    background-color: #1f2937;
+    width: auto;
+    height: 500px;
+}
+#navbar {
+    display: flex;
+    flex-direction: row;
+}
+#nav-logo {
+    color: red;
+    font-size: 36px;
+    margin-top: 10px;
+    margin-left: 180px;
+}
+#nav-scl {
+    font-size: 18px;
+    display: flex;
+    gap: 30px;
+    margin: 20px 150px auto auto;
+}
+#nav-scl a {
+    color: white;
+}
+#main {
+    display: flex;
+    gap: 50px;
+    margin: 130px auto 190px 270px;
+}
+#main-txt h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+#main-txt h3 {
+    color: #e5e7eb;
+    font-size: 18px;
+    text-align: start;
+    margin-top: 10px;
+    line-height: 25px;
+}
+#main img {
+    width: 270px;
+    height: 360px;
+    margin: -100px auto auto 350px;
+}
+#info {
+    color: black;
+    margin-bottom: 20px;
+}
+#info h1 {
+    color: #1f2937;
+}
+#facts {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+#fx-1 {
+    margin-left: 100px;
+}
+#fx-4 {
+    margin-right: 100px;
+}
+#facts h2 {
+    font-size: 20px;
+    margin-top: 5px;
+}
+.fx-img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 3px;
+    border-radius: 15px;
+}
+#quote {
+    background: #e5e7eb;
+    width: auto;
+    height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    line-height: 50px;
+}
+#quote h1 {
+    color: #1f2937;
+    text-align: start;
+}
+#quote h3 {
+    color: #000000;
+    font-style: italic;
+    margin: 10px 100px 10px auto;
+    font-weight: normal;
+}
+#card {
+    background: #3882f6;
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    height: 180px;
+    margin: 80px auto;
+}
+#learn-txt {
+    margin: auto 40px auto 80px;
+}
+#learn-txt h2 {
+    margin-bottom: 5px;
+}
+#learn-txt h4 {
+    margin-top: 10px;
+}
+#wiki-button {
+    background: transparent;
+    color: white;
+    margin: 65px 80px;
+    padding: 10px 15px;
+    border: 2px solid white;
+    cursor: default;
+}
